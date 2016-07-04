@@ -37,11 +37,20 @@ https://learn.adafruit.com/series/learn-raspberry-pi
 ## Sensors
 ### GPIOs
 To read and write GPIO pins, try the [rpi-gpio](https://www.npmjs.com/package/rpi-gpio) module 
+
     $ npm install rpi-gpio
 
 For details on which pin does what, see http://pinout.xyz/pinout
 ### Digital input
-_TODO_
+    var gpio = require('rpi-gpio');
+
+    gpio.setup(7, gpio.DIR_IN, readInput);
+ 
+    function readInput() {
+        gpio.read(7, function(err, value) {
+            console.log('The value is ' + value);
+        });
+    }
 ### Digital output
 _TODO_
 ### Analog input via Arduino Uno
@@ -64,11 +73,11 @@ E.g.
     var SerialPort = require('serialport');
 
     var port = new SerialPort('/dev/ttyACM0', {
-      parser: SerialPort.parsers.readline('\n')
+        parser: SerialPort.parsers.readline('\n')
     });
 
     port.on('data', function (data) {
-      console.log('Data: ' + data);
+        console.log('Data: ' + data);
     });
 
 ### Analog output
