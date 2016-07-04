@@ -91,6 +91,7 @@ E.g.
 https://thingspeak.com/
 * POST http://api.thingspeak.com/update?key=WRITE_API_KEY&field1=42
 * GET http://api.thingspeak.com/channels/CHANNEL_ID/feed.json?key=READ_API_KEY 
+
 ### Dweet.io
 http://dweet.io/
 * GET|POST https://dweet.io/dweet/for/THING_NAME?name=value
