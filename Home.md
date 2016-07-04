@@ -5,7 +5,7 @@ https://www.raspberrypi.org/downloads/raspbian/ > Download [Jessie Lite](https:/
 https://github.com/RayViljoen/Raspberry-PI-SD-Installer-OS-X (Mac OSX, /dev/disk2s1)
 https://fedoraproject.org/wiki/Fedora_ARM_Installer#Download_.26_Install_-_1.1.1-8 (Windows)
 ## Find your Pi
-With _ifconfig_ (or _ipconfig_ on Windows) and [nmap](https://nmap.org/download.html)
+With _ifconfig_ (or _ipconfig_ on Windows) and [nmap](https://nmap.org/download.html), using your local IP
 
     $ ifconfig
     en0: flags…
