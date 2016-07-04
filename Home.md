@@ -36,9 +36,10 @@ https://www.raspberrypi.org/documentation/configuration/wireless/wireless-cli.md
 https://learn.adafruit.com/series/learn-raspberry-pi
 ## Sensors
 ### GPIOs
-http://pinout.xyz/pinout
-
+To read and write GPIO pins, try the [rpi-gpio](https://www.npmjs.com/package/rpi-gpio) module 
     $ npm install rpi-gpio
+
+For details on which pin does what, see http://pinout.xyz/pinout
 ### Digital input
 _TODO_
 ### Digital output
