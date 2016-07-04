@@ -23,6 +23,8 @@ With _ifconfig_ (or _ipconfig_ on Windows) and [nmap](https://nmap.org/download.
 With _ssh_ (or [PuTTY](http://www.putty.org/) on Windows), default password _raspberry_
 
     $ ssh pi@192.168.0.42
+### Remotely access your Pi
+https://yaler.net/raspberrypi
 ### Configure Wi-Fi
 https://www.raspberrypi.org/documentation/configuration/wireless/wireless-cli.md
 ### Install Node.js
@@ -35,7 +37,7 @@ https://learn.adafruit.com/series/learn-raspberry-pi
 ### GPIOs
 http://pinout.xyz/pinout
 ### Analog Input via Arduino Uno
-To wire e.g. an LDR to the Arduino (Pin A0), see [this Arduino tutorial](http://www.tamberg.org/chopen/2015/IoTPrototyping.pdf), p.28
+(To wire e.g. an LDR to the Arduino (Pin A0), see [this Arduino tutorial](http://www.tamberg.org/chopen/2015/IoTPrototyping.pdf), p.28)
 
 [Arduino IDE](https://www.arduino.cc/en/Main/Software) > Examples > Basics > AnalogReadSerial, Upload
 
@@ -44,3 +46,4 @@ Connect the Arduino to the Raspberry Pi via USB
 On the Raspberry Pi, check the output with
 
     $ cat /dev/ttyACM0
+
