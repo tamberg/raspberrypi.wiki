@@ -95,6 +95,6 @@ http://dweet.io/
 ### Web server
 https://bitbucket.org/tamberg/iotworkshop/raw/tip/NodeJS/http-logger.js
 https://docs.nodejitsu.com/articles/HTTP/servers/
-### WebSocket
+### WebSocket server
 https://yaler.net/nodejs-websocket-server
 ## Visualising data
