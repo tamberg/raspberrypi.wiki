@@ -37,6 +37,8 @@ https://learn.adafruit.com/series/learn-raspberry-pi
 ## Sensors
 ### GPIOs
 http://pinout.xyz/pinout
+
+    $ npm install rpi-gpio
 ### Digital input
 _TODO_
 ### Digital output
@@ -70,3 +72,13 @@ E.g.
 
 ### Analog output
 _TODO_
+
+## Sending data to the Cloud
+### ThingSpeak
+https://thingspeak.com/
+### Dweet.io
+http://dweet.io/
+## Serving data from the Raspberry Pi
+### WebSocket
+https://yaler.net/nodejs-websocket-server
+## Visualising data
