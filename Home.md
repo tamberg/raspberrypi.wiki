@@ -35,6 +35,8 @@ https://learn.adafruit.com/series/learn-raspberry-pi
 ### GPIOs
 http://pinout.xyz/pinout
 ### Analog Input via Arduino Uno
+To wire e.g. an LDR to the Arduino (Pin A0), see [this Arduino tutorial](http://www.tamberg.org/chopen/2015/IoTPrototyping.pdf), p.28
+
 [Arduino IDE](https://www.arduino.cc/en/Main/Software) > Examples > Basics > AnalogReadSerial, Upload
 
 Connect the Arduino to the Raspberry Pi via USB
@@ -42,5 +44,3 @@ Connect the Arduino to the Raspberry Pi via USB
 On the Raspberry Pi, check the output with
 
     $ cat /dev/ttyACM0
-
-To wire an LDR to A0, see [this](http://www.tamberg.org/chopen/2015/IoTPrototyping.pdf), p.28
