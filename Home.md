@@ -86,9 +86,6 @@ E.g.
         console.log(data);
     });
 
-### Analog output
-_TODO_
-
 ## Sending data to the Cloud
 ### ThingSpeak
 https://thingspeak.com/
