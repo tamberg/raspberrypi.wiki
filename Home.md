@@ -92,6 +92,9 @@ https://thingspeak.com/
 ### Dweet.io
 http://dweet.io/
 ## Serving data from the Raspberry Pi
+### Web server
+https://bitbucket.org/tamberg/iotworkshop/raw/tip/NodeJS/http-logger.js
+https://docs.nodejitsu.com/articles/HTTP/servers/
 ### WebSocket
 https://yaler.net/nodejs-websocket-server
 ## Visualising data
