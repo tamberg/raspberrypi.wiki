@@ -1,4 +1,4 @@
-tamberg's Raspberry Pi Wiki
+Welcome to @tamberg's Raspberry Pi Wiki
 ## IMG to SD Card
 https://www.raspberrypi.org/downloads/raspbian/ > Download [Jessie Lite](https://downloads.raspberrypi.org/raspbian_lite_latest) > Unzip IMG
 
