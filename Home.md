@@ -38,3 +38,7 @@ http://pinout.xyz/pinout
 [Arduino IDE](https://www.arduino.cc/en/Main/Software) > Examples > Basics > AnalogReadSerial, Upload
 
 Connect the Arduino to the Raspberry Pi via USB
+
+On the Raspberry Pi, check the output with
+
+    $ screen /dev/ttyACM0 9600
