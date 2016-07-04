@@ -20,9 +20,9 @@ With _ifconfig_ (or _ipconfig_ on Windows) and [nmap](https://nmap.org/download.
     …
     22/tcp open  ssh
 ### Access your Pi
-With _ssh_ (or [PuTTY](http://www.putty.org/) on Windows)
+With _ssh_ (or [PuTTY](http://www.putty.org/) on Windows), default password: raspberry
 
-    $ ssh pi@192.168.0.42 (pw:raspberry)
+    $ ssh pi@192.168.0.42
 ### Wi-Fi
 https://www.raspberrypi.org/documentation/configuration/wireless/wireless-cli.md
 ### Install Node.js
