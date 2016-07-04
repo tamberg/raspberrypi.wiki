@@ -50,3 +50,15 @@ On the Raspberry Pi, check the output with
 In Node.js, to read the serial port, try the [serialport](https://www.npmjs.com/package/serialport) library
 
     $ npm install serialport
+
+E.g.
+
+    var SerialPort = require('serialport');
+
+    var port = new SerialPort('/dev/ttyACM0', {
+      parser: SerialPort.parsers.readline('\n')
+    });
+
+    port.on('data', function (data) {
+      console.log('Data: ' + data);
+    });
