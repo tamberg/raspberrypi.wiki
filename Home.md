@@ -48,7 +48,7 @@ For details on which pin does what, see http://pinout.xyz/pinout
  
     function readInput() {
         gpio.read(7, function(err, value) {
-            console.log('The value is ' + value);
+            console.log(value);
         });
     }
 ### Digital output
@@ -83,7 +83,7 @@ E.g.
     });
 
     port.on('data', function (data) {
-        console.log('Data: ' + data);
+        console.log(data);
     });
 
 ### Analog output
