@@ -1,4 +1,4 @@
-## @tamberg's Raspberry Pi Wiki
+# @tamberg's Raspberry Pi Wiki
 Build IoT projects with Raspberry Pi, Arduino and Node.js
 ## Setup
 ### IMG to SD Card
