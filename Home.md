@@ -32,7 +32,7 @@ https://www.raspberrypi.org/documentation/configuration/wireless/wireless-cli.md
     $ wget http://node-arm.herokuapp.com/node_latest_armhf.deb
     $ sudo dpkg -i node_latest_armhf.deb
     $ node -v
-### More
+### Learn more
 https://learn.adafruit.com/series/learn-raspberry-pi
 ## Sensors
 ### GPIOs
