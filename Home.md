@@ -52,7 +52,13 @@ For details on which pin does what, see http://pinout.xyz/pinout
         });
     }
 ### Digital output
-_TODO_
+    var gpio = require('rpi-gpio');
+ 
+    gpio.setup(7, gpio.DIR_OUT, writeOutput);
+ 
+    function writeOutput() {
+        gpio.write(7, true, function(err) {});
+    }
 ### Analog input via Arduino Uno
 (To wire e.g. an LDR to the Arduino, pin A0, see [this Arduino tutorial](http://www.tamberg.org/chopen/2015/IoTPrototyping.pdf), p.28)
 
