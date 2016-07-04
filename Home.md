@@ -94,8 +94,8 @@ https://thingspeak.com/
 
 ### Dweet.io
 http://dweet.io/
-* GET|POST https://dweet.io/dweet/for/THING_NAME?name=value
-* GET|POST https://dweet.io/dweet/for/THING_NAME?name=value&name2=value2
+* POST|GET https://dweet.io/dweet/for/THING_NAME?name=value
+* POST|GET https://dweet.io/dweet/for/THING_NAME?name=value&name2=value2
 * GET https://dweet.io/get/latest/dweet/for/THING_NAME
 
 ## Serving data from the Raspberry Pi
