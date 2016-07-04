@@ -1,8 +1,8 @@
 ## IMG to SD Card
 https://www.raspberrypi.org/downloads/raspbian/ > Download [Jessie Lite](https://downloads.raspberrypi.org/raspbian_lite_latest) > Unzip
 
-https://github.com/RayViljoen/Raspberry-PI-SD-Installer-OS-X (Mac OSX)
-https://fedoraproject.org/wiki/Fedora_ARM_Installer#Download_.26_Install_-_1.1.1-8 (Win)
+Mac https://github.com/RayViljoen/Raspberry-PI-SD-Installer-OS-X (/dev/disk2s1)
+Win https://fedoraproject.org/wiki/Fedora_ARM_Installer#Download_.26_Install_-_1.1.1-8
 
 ## Wi-Fi
 https://www.raspberrypi.org/documentation/configuration/wireless/wireless-cli.md
