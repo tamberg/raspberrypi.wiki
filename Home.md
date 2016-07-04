@@ -41,4 +41,6 @@ Connect the Arduino to the Raspberry Pi via USB
 
 On the Raspberry Pi, check the output with
 
-    $ screen /dev/ttyACM0 9600
+    $ cat /dev/ttyACM0
+
+To wire an LDR to A0, see [this](http://www.tamberg.org/chopen/2015/IoTPrototyping.pdf), p.28
