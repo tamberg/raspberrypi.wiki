@@ -1,7 +1,7 @@
 # @tamberg's Raspberry Pi Wiki
 Build IoT projects with Raspberry Pi, Arduino and Node.js
 ## Setup
-### IMG to SD Card
+### IMG to SD card
 https://www.raspberrypi.org/downloads/raspbian/ > Download [Jessie Lite](https://downloads.raspberrypi.org/raspbian_lite_latest) > Unzip IMG
 
 https://github.com/RayViljoen/Raspberry-PI-SD-Installer-OS-X (Mac OSX, /dev/disk2s1)
