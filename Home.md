@@ -86,11 +86,14 @@ E.g.
         console.log(data);
     });
 
-## Sending data to the Cloud
+## Sending data to the cloud
 ### ThingSpeak
 https://thingspeak.com/
 ### Dweet.io
 http://dweet.io/
+https://dweet.io/dweet/for/THING_NAME?name=value
+https://dweet.io/dweet/for/THING_NAME?name=value&name2=value2
+https://dweet.io/get/latest/dweet/for/THING_NAME
 ## Serving data from the Raspberry Pi
 ### Web server
 https://bitbucket.org/tamberg/iotworkshop/raw/tip/NodeJS/http-logger.js
