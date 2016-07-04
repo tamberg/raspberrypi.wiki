@@ -12,12 +12,22 @@ With _ifconfig_ (or _ipconfig_ on Windows) and [nmap](https://nmap.org/download.
     en0: flags…
         ether…
         inet6…
-        inet 192.168.0.…
+        inet 192.168.0.23
         …
 
     $ nmap 192.168.0.0-255 -p22
+    Nmap scan report for 192.168.0.42
+    …
+    22/tcp open  ssh
+### Access your Pi
+With _ssh_ (or [PuTTY](http://www.putty.org/) on Windows)
+    $ ssh pi@192.168.0.42 (pw:raspberry)
 ### Wi-Fi
 https://www.raspberrypi.org/documentation/configuration/wireless/wireless-cli.md
+### Install Node.js
+    $ wget http://node-arm.herokuapp.com/node_latest_armhf.deb
+    $ sudo dpkg -i node_latest_armhf.deb
+    $ node -v
 ### More
 https://learn.adafruit.com/series/learn-raspberry-pi
 ## Sensors
