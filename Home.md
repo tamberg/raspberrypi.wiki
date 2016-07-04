@@ -105,7 +105,8 @@ https://docs.nodejitsu.com/articles/HTTP/servers/
 ### WebSocket server
 https://yaler.net/nodejs-websocket-server
 ## Visualising data
+### Freeboard.io dashboard
 https://freeboard.io/
-
+### Google charts, gauges, etc.
 https://developers.google.com/chart/
 https://developers.google.com/chart/image/docs/chart_playground (old URL-based Chart API)
