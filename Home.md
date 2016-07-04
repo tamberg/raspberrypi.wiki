@@ -23,7 +23,7 @@ With _ifconfig_ (or _ipconfig_ on Windows) and [nmap](https://nmap.org/download.
 With _ssh_ (or [PuTTY](http://www.putty.org/) on Windows), default password _raspberry_
 
     $ ssh pi@192.168.0.42
-### Wi-Fi
+### Configure Wi-Fi
 https://www.raspberrypi.org/documentation/configuration/wireless/wireless-cli.md
 ### Install Node.js
     $ wget http://node-arm.herokuapp.com/node_latest_armhf.deb
