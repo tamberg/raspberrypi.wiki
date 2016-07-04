@@ -37,7 +37,11 @@ https://learn.adafruit.com/series/learn-raspberry-pi
 ## Sensors
 ### GPIOs
 http://pinout.xyz/pinout
-### Analog Input via Arduino Uno
+### Digital input
+_TODO_
+### Digital output
+_TODO_
+### Analog input via Arduino Uno
 (To wire e.g. an LDR to the Arduino, pin A0, see [this Arduino tutorial](http://www.tamberg.org/chopen/2015/IoTPrototyping.pdf), p.28)
 
 [Arduino IDE](https://www.arduino.cc/en/Main/Software) > Examples > Basics > AnalogReadSerial, Upload
@@ -63,3 +67,6 @@ E.g.
     port.on('data', function (data) {
       console.log('Data: ' + data);
     });
+
+### Analog output
+_TODO_
