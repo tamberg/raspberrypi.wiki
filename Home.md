@@ -101,7 +101,7 @@ E.g.
         console.log(data);
     });
 
-Also works for
+**Also works for**
 * http://bildr.org/2011/04/sensing-orientation-with-the-adxl335-arduino/ (ADXL335 Accelerometer)
 
 ## Sending data to the cloud
