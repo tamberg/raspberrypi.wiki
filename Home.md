@@ -68,8 +68,9 @@ For details on which pin does what, see http://pinout.xyz/pinout
     gpio.setMode(gpio.MODE_BCM);
     gpio.setup(23, gpio.DIR_IN, gpio.EDGE_BOTH);
     gpio.on('change', function(pin, value) {
-            console.log('Pin ' + pin + ': ' + value);
+            console.log('pin ' + pin + ': ' + value);
     });
+    console.log('listening to pin 23...');
 
 Or
 
@@ -77,9 +78,8 @@ Or
     button = GpioStream.readable(23);
 
     button.on('data', (chunk) => {
-        console.log('' + chunk);
+        console.log('pin 23: ' + chunk);
     });
-
     console.log('listening to pin 23...');
 
 ### Digital output
