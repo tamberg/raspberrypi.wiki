@@ -57,7 +57,7 @@ To read and write GPIO pins, try the [rpi-gpio](https://www.npmjs.com/package/rp
 
     $ npm install rpi-gpio
 
-or
+Or
 
     $ npm install gpio-stream
 
