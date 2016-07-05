@@ -124,6 +124,7 @@ E.g.
 * http://bildr.org/2011/04/sensing-orientation-with-the-adxl335-arduino/ (Accelerometer)
 
 ## Sending data to the cloud
+Raspberry Pi as a client
 ### ThingSpeak
 https://thingspeak.com/
 * POST http://api.thingspeak.com/update?key=WRITE_API_KEY&field1=42
@@ -136,6 +137,7 @@ http://dweet.io/
 * GET https://dweet.io/get/latest/dweet/for/THING_NAME
 
 ## Serving data from the Raspberry Pi
+Raspberry Pi as a server
 ### Web server
 https://bitbucket.org/tamberg/iotworkshop/raw/tip/NodeJS/http-logger.js
 https://docs.nodejitsu.com/articles/HTTP/servers/
