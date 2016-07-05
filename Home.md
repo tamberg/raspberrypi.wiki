@@ -149,7 +149,7 @@ https://freeboard.io/
 ### Google charts, gauges, etc.
 https://developers.google.com/chart/
 * https://google-developers.appspot.com/chart/interactive/docs/gallery
-* https://developers.google.com/chart/image/docs/chart_playground (old URL-based Chart API)
+* https://developers.google.com/chart/image/docs/chart_playground (old Chart API)
 
 ### Plot.ly
 http://plot.ly/
