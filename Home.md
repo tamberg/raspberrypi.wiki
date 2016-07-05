@@ -55,15 +55,17 @@ https://learn.adafruit.com/series/learn-raspberry-pi
 ### GPIOs
 To read and write GPIO pins, try the [rpi-gpio](https://www.npmjs.com/package/rpi-gpio) or the [gpio-stream](https://nodejs.org/api/stream.html) module 
 
+For details on which pin does what, see http://pinout.xyz/pinout
+
     $ npm install rpi-gpio
 
 Or
 
     $ npm install gpio-stream
 
-**Note:** _rpi-gpio_ requires _sudo_
+**Note**
+_rpi-gpio_ requires _sudo_
 
-For details on which pin does what, see http://pinout.xyz/pinout
 ### Digital input
     var gpio = require('rpi-gpio');
 
