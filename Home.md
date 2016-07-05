@@ -76,7 +76,6 @@ Or
 
     var GpioStream = require('gpio-stream'),
     button = GpioStream.readable(23);
-
     button.on('data', (chunk) => {
         console.log('pin 23: ' + chunk);
     });
