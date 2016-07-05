@@ -63,8 +63,7 @@ Or
 
     $ npm install gpio-stream
 
-**Note**
-_rpi-gpio_ requires _sudo_
+**Note:** _rpi-gpio_ requires _sudo_
 
 ### Digital input
     var gpio = require('rpi-gpio');
