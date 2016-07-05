@@ -129,6 +129,7 @@ https://freeboard.io/
 https://developers.google.com/chart/
 * https://google-developers.appspot.com/chart/interactive/docs/gallery
 * https://developers.google.com/chart/image/docs/chart_playground (old URL-based Chart API)
+
 ### Plot.ly
 http://plot.ly/
 * https://github.com/plotly/raspberrypi
