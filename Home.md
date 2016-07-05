@@ -127,7 +127,8 @@ https://yaler.net/nodejs-websocket-server
 https://freeboard.io/
 ### Google charts, gauges, etc.
 https://developers.google.com/chart/
-https://developers.google.com/chart/image/docs/chart_playground (old URL-based Chart API)
+* https://google-developers.appspot.com/chart/interactive/docs/gallery
+* https://developers.google.com/chart/image/docs/chart_playground (old URL-based Chart API)
 ### Plot.ly
 http://plot.ly/
 * https://github.com/plotly/raspberrypi
