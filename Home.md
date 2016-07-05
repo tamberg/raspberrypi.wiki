@@ -128,3 +128,5 @@ https://freeboard.io/
 ### Google charts, gauges, etc.
 https://developers.google.com/chart/
 https://developers.google.com/chart/image/docs/chart_playground (old URL-based Chart API)
+### Plot.ly
+http://plot.ly/
