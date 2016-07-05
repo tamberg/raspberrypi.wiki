@@ -57,6 +57,10 @@ To read and write GPIO pins, try the [rpi-gpio](https://www.npmjs.com/package/rp
 
     $ npm install rpi-gpio
 
+or
+
+    $ npm install gpio-stream
+
 For details on which pin does what, see http://pinout.xyz/pinout
 ### Digital input
     var gpio = require('rpi-gpio');
@@ -68,6 +72,18 @@ For details on which pin does what, see http://pinout.xyz/pinout
             console.log(value);
         });
     }
+
+Or
+
+    var GpioStream = require('gpio-stream'),
+    button = GpioStream.readable(23);
+
+    button.on('data', (chunk) => {
+        console.log('' + chunk);
+    });
+
+    console.log('listening to pin 23...');
+
 ### Digital output
     var gpio = require('rpi-gpio');
  
