@@ -65,13 +65,11 @@ For details on which pin does what, see http://pinout.xyz/pinout
 ### Digital input
     var gpio = require('rpi-gpio');
 
-    gpio.setup(7, gpio.DIR_IN, readInput);
- 
-    function readInput() {
-        gpio.read(7, function(err, value) {
-            console.log(value);
-        });
-    }
+    gpio.setMode(gpio.MODE_BCM);
+    gpio.setup(23, gpio.DIR_IN, gpio.EDGE_BOTH);
+    gpio.on('change', function(pin, value) {
+            console.log('Pin ' + pin + ': ' + value);
+    });
 
 Or
 
