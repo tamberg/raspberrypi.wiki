@@ -130,3 +130,5 @@ https://developers.google.com/chart/
 https://developers.google.com/chart/image/docs/chart_playground (old URL-based Chart API)
 ### Plot.ly
 http://plot.ly/
+* https://github.com/plotly/raspberrypi
+* http://makezine.com/2014/01/21/streaming-data-with-plotly/
