@@ -53,7 +53,7 @@ With _scp_ (or [WinSCP](http://winscp.net/eng/download.php) on Windows)
 https://learn.adafruit.com/series/learn-raspberry-pi
 ## Sensors
 ### GPIOs
-To read and write GPIO pins, try the [rpi-gpio](https://www.npmjs.com/package/rpi-gpio) module 
+To read and write GPIO pins, try the [rpi-gpio](https://www.npmjs.com/package/rpi-gpio) or the [gpio-stream](https://nodejs.org/api/stream.html) module 
 
     $ npm install rpi-gpio
 
