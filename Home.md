@@ -28,6 +28,22 @@ With _ssh_ (or [PuTTY](http://www.putty.org/) on Windows), default password _ras
 https://yaler.net/raspberrypi
 ### Configure Wi-Fi
 https://www.raspberrypi.org/documentation/configuration/wireless/wireless-cli.md
+
+Open the W-Fi config
+
+    $ sudo nano /etc/wpa_supplicant/wpa_supplicant.conf
+
+Then set the Wi-Fi credentials
+
+    country=GB
+    ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev
+    update_config=1
+
+    network={
+        ssid="WIFI_SSID"
+        psk="WIFI_PASS"
+    }
+
 ### Install Node.js
     $ wget http://node-arm.herokuapp.com/node_latest_armhf.deb
     $ sudo dpkg -i node_latest_armhf.deb
