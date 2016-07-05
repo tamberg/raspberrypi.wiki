@@ -156,4 +156,4 @@ http://plot.ly/
 * https://github.com/plotly/raspberrypi
 * https://github.com/plotly/plotly-nodejs
 * http://makezine.com/2014/01/21/streaming-data-with-plotly/
-* https://bitbucket.org/tamberg/iotworkshop/src/tip/NodeJS/serial-plotly-forwarder.js
+* https://bitbucket.org/tamberg/iotworkshop/raw/tip/NodeJS/serial-plotly-forwarder.js
