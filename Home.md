@@ -43,6 +43,8 @@ Then set the Wi-Fi credentials
         psk="WIFI_PASS"
     }
 
+### Copy files to your Pi
+With _scp_ (or [WinSCP](http://winscp.net/eng/download.php) on Windows)
 ### Install Node.js
     $ wget http://node-arm.herokuapp.com/node_latest_armhf.deb
     $ sudo dpkg -i node_latest_armhf.deb
