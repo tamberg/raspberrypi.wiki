@@ -152,4 +152,5 @@ https://developers.google.com/chart/
 ### Plot.ly
 http://plot.ly/
 * https://github.com/plotly/raspberrypi
+* https://github.com/plotly/plotly-nodejs
 * http://makezine.com/2014/01/21/streaming-data-with-plotly/
