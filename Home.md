@@ -158,3 +158,16 @@ http://plot.ly/
 * http://makezine.com/2014/01/21/streaming-data-with-plotly/
 * https://bitbucket.org/tamberg/iotworkshop/raw/tip/NodeJS/plotly-serial-stream.js
 * https://bitbucket.org/tamberg/iotworkshop/raw/tip/NodeJS/plotly-serial-multistream.js
+    void  setup ()  { 
+        Serial.begin(9600); 
+    }
+
+    void  loop  ()  {
+        Serial.print(analogRead(A0));
+        Serial.print(',');
+        Serial.print(analogRead(A1));
+        Serial.print(',');
+        Serial.print(analogRead(A2));
+        Serial.println();
+        delay(100);
+    }
