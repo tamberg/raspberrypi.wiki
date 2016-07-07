@@ -158,6 +158,9 @@ http://plot.ly/
 * http://makezine.com/2014/01/21/streaming-data-with-plotly/
 * https://bitbucket.org/tamberg/iotworkshop/raw/tip/NodeJS/plotly-serial-stream.js
 * https://bitbucket.org/tamberg/iotworkshop/raw/tip/NodeJS/plotly-serial-multistream.js
+
+Arduino example to use with _plotly-serial-multistream.js_
+
     void  setup ()  { 
         Serial.begin(9600); 
     }
