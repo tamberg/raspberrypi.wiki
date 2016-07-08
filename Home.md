@@ -139,6 +139,7 @@ http://dweet.io/
 ## Serving data from the Raspberry Pi
 Raspberry Pi as a server
 ### Web server
+https://bitbucket.org/tamberg/iotworkshop/raw/tip/NodeJS/pin23-web-service.js
 https://bitbucket.org/tamberg/iotworkshop/raw/tip/NodeJS/http-logger.js
 https://docs.nodejitsu.com/articles/HTTP/servers/
 ### WebSocket server
