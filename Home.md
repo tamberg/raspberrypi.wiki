@@ -129,6 +129,7 @@ Raspberry Pi as a client
 https://thingspeak.com/
 * POST http://api.thingspeak.com/update?key=WRITE_API_KEY&field1=42
 * GET http://api.thingspeak.com/channels/CHANNEL_ID/feed.json?key=READ_API_KEY 
+* https://bitbucket.org/tamberg/iotworkshop/src/tip/Bash/thingspeak-cputemp/ (CPU Temp Logger)
 
 ### Dweet.io
 http://dweet.io/
