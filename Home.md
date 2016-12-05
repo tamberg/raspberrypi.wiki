@@ -24,6 +24,11 @@ With _ifconfig_ (or _ipconfig_ on Windows) and [nmap](https://nmap.org/download.
 With _ssh_ (or [PuTTY](http://www.putty.org/) on Windows), default password _raspberry_
 
     $ ssh pi@192.168.0.42
+
+Or [via FTDI Serial](http://makezine.com/2014/02/28/talking-to-the-raspberry-pis-serial-console-with-an-ftdi-breakout-board/)
+
+    3V3 (!), Pin 6 = GND, 8 = TX, 10 = RX
+
 ### Remotely access your Pi
 https://yaler.net/raspberrypi
 ### Configure Wi-Fi
