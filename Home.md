@@ -29,6 +29,18 @@ Or [via FTDI Serial](http://makezine.com/2014/02/28/talking-to-the-raspberry-pis
 
     3V3 (!), Pin 6 = GND, 8 = TX, 10 = RX
 
+Or [via USB, for the Zero](https://www.thepolyglotdeveloper.com/2016/06/connect-raspberry-pi-zero-usb-cable-ssh/)
+
+    # Add the following line to the bottom of config.txt on the SD card
+    dtoverlay=dwc2
+
+    # Add the following parameter after rootwait in cmdline.txt
+    modules-load=dwc2,g_ether
+
+    # Add a file called ssh, insert the SD card, plug in USB
+
+    $ ssh pi@raspberrypi.local
+
 ### Remotely access your Pi
 https://yaler.net/raspberrypi
 ### Configure Wi-Fi
