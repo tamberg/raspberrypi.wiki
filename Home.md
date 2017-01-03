@@ -37,7 +37,7 @@ Or [via USB, for the Zero](https://www.thepolyglotdeveloper.com/2016/06/connect-
     # Add the following parameter after rootwait in cmdline.txt
     modules-load=dwc2,g_ether
 
-    # Add a file called ssh, insert the SD card, plug in USB
+    # Add a file called ssh, insert SD card, plug in USB
 
     $ ssh pi@raspberrypi.local
 
