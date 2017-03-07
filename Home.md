@@ -49,7 +49,7 @@ https://yaler.net/raspberrypi
 ### Configure Wi-Fi
 https://www.raspberrypi.org/documentation/configuration/wireless/wireless-cli.md
 
-Open the W-Fi config
+Open the Wi-Fi config
 
     $ sudo nano /etc/wpa_supplicant/wpa_supplicant.conf
 
@@ -62,6 +62,10 @@ Then set the Wi-Fi credentials
         ssid="WIFI_SSID"
         psk="WIFI_PASS"
     }
+
+Or create the same file [on the SD card](http://raspberrypi.stackexchange.com/questions/10251/prepare-sd-card-for-wifi-on-headless-pi)
+
+    /boot/wpa_supplicant.conf
 
 ### Copy files to your Pi
 With _scp_ (or [WinSCP](http://winscp.net/eng/download.php) on Windows)
