@@ -7,7 +7,7 @@ https://www.raspberrypi.org/downloads/raspbian/ > Download [Jessie Lite](https:/
 https://github.com/RayViljoen/Raspberry-PI-SD-Installer-OS-X (Mac OSX, /dev/disk2s1)
 https://fedoraproject.org/wiki/Fedora_ARM_Installer#Download_.26_Install_-_1.1.1-8 (Windows)
 
-Then, add a (empty) file called `ssh` to the SD card, to [enable SSH](https://www.raspberrypi.org/blog/a-security-update-for-raspbian-pixel/).
+Then, add a (empty) file called `ssh` (`/boot/ssh` on Stretch) to the SD card, to [enable SSH](https://www.raspberrypi.org/blog/a-security-update-for-raspbian-pixel/).
 
 ### Find your Pi
 With _ifconfig_ (or _ipconfig_ on Windows) and [nmap](https://nmap.org/download.html), using your local IP
