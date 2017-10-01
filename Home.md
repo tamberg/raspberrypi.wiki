@@ -55,15 +55,12 @@ Open the Wi-Fi config
 
 Then set the Wi-Fi credentials
 
-    country=US
     ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev
     update_config=1
 
     network={
         ssid="WIFI_SSID"
-        scan_ssid=1
         psk="WIFI_PASS"
-        key_mgmt=WPA-PSK
     }
 
 Or create the same file [on the boot partition of the SD card](http://raspberrypi.stackexchange.com/questions/10251/prepare-sd-card-for-wifi-on-headless-pi) ([on Stretch](https://www.raspberrypi.org/forums/viewtopic.php?t=191252))
