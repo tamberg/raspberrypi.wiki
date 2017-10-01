@@ -63,9 +63,9 @@ Then set the Wi-Fi credentials
         psk="WIFI_PASS"
     }
 
-Or create the same file [on the SD card](http://raspberrypi.stackexchange.com/questions/10251/prepare-sd-card-for-wifi-on-headless-pi)
+Or create the same file [on the boot partition of the SD card](http://raspberrypi.stackexchange.com/questions/10251/prepare-sd-card-for-wifi-on-headless-pi)
 
-    /boot/wpa_supplicant.conf
+    `wpa_supplicant.conf`
 
 ### Copy files to your Pi
 With _scp_ (or [WinSCP](http://winscp.net/eng/download.php) on Windows)
