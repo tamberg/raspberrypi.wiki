@@ -82,6 +82,12 @@ and add the line
 
     sudo hologram modem connect
 
+if you dare, also add
+
+    dtoverlay=pi3-disable-wifi
+
+to the file _boot/config.txt_
+
 ### Copy files to your Pi
 With _scp_ (or [WinSCP](http://winscp.net/eng/download.php) on Windows)
 ### Install Node.js
