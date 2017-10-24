@@ -67,12 +67,28 @@ Or create the same file [on the boot partition of the SD card](http://raspberryp
 
     wpa_supplicant.conf
 
+### Configure 3G with [Hologram Nova](https://hologram.io/start)
+    $ sudo apt-get update
+    $ sudo apt-get remove python-pip
+    $ sudo easy_install pip
+    $ curl -L hologram.io/python-install | bash
+    $ sudo hologram modem connect
+
+Then open _rc.local_ with
+
+    $ sudo nano /etc/rc.local
+
+and add the line
+
+    sudo hologram modem connect
+
 ### Copy files to your Pi
 With _scp_ (or [WinSCP](http://winscp.net/eng/download.php) on Windows)
 ### Install Node.js
     $ wget http://node-arm.herokuapp.com/node_latest_armhf.deb
     $ sudo dpkg -i node_latest_armhf.deb
     $ node -v
+
 ### Learn more
 https://learn.adafruit.com/series/learn-raspberry-pi
 ## Sensors
