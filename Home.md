@@ -73,7 +73,7 @@ For setup, create the same file [on the boot partition of the SD card](http://ra
 
     wpa_supplicant.conf
 
-### Undo [Soft Blocking](https://askubuntu.com/questions/62166/siocsifflags-operation-not-possible-due-to-rf-kill#62167) of wlan0
+### Undo [Soft Blocking](https://askubuntu.com/questions/62166/siocsifflags-operation-not-possible-due-to-rf-kill#62167) if wlan0 missing
     $ sudo rfkill list
     $ sudo rfkill unblock wifi
 
