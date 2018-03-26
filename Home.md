@@ -240,6 +240,6 @@ Arduino example to use with _plotly-serial-multistream.js_
 ### Hardware [version](http://ozzmaker.com/check-raspberry-software-hardware-version-command-line/)
     $ cat /proc/cpuinfo
 
-### Undo [Soft Blocking](https://askubuntu.com/questions/62166/siocsifflags-operation-not-possible-due-to-rf-kill#62167) if wlan0 missing
+### Undo [soft blocking](https://askubuntu.com/questions/62166/siocsifflags-operation-not-possible-due-to-rf-kill#62167) if wlan0 missing
     $ sudo rfkill list
     $ sudo rfkill unblock wifi
