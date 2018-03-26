@@ -55,17 +55,23 @@ Open the Wi-Fi config
 
 Then set the Wi-Fi credentials
 
+    country=CH
     ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev
     update_config=1
 
     network={
         ssid="WIFI_SSID"
         psk="WIFI_PASS"
+        key_mgmt=WPA-PSK
     }
 
 Or create the same file [on the boot partition of the SD card](http://raspberrypi.stackexchange.com/questions/10251/prepare-sd-card-for-wifi-on-headless-pi) ([on Stretch](https://www.raspberrypi.org/forums/viewtopic.php?t=191252))
 
     wpa_supplicant.conf
+
+### Undo [Soft Blocking](https://askubuntu.com/questions/62166/siocsifflags-operation-not-possible-due-to-rf-kill#62167) of wlan0
+    $ sudo rfkill list
+    $ sudo rfkill unblock wifi
 
 ### Configure 3G with [Hologram Nova](https://hologram.io/start)
     $ sudo apt-get update
