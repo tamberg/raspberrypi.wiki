@@ -230,6 +230,9 @@ Arduino example to use with _plotly-serial-multistream.js_
     }
 
 ## Troubleshooting
+### Show syslog
+    $ cat /var/log/syslog
+
 ### Linux version
     $ uname -a
     $ cat /etc/os-release 
