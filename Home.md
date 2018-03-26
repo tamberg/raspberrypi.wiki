@@ -237,7 +237,7 @@ Arduino example to use with _plotly-serial-multistream.js_
     $ uname -a
     $ cat /etc/os-release 
 
-### Hardware [version](http://ozzmaker.com/check-raspberry-software-hardware-version-command-line/)
+### Hardware [revision](https://www.raspberrypi.org/documentation/hardware/raspberrypi/revision-codes/README.md)
     $ cat /proc/cpuinfo
 
 ### Undo [soft blocking](https://askubuntu.com/questions/62166/siocsifflags-operation-not-possible-due-to-rf-kill#62167) if wlan0 missing
