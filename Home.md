@@ -232,3 +232,7 @@ Arduino example to use with _plotly-serial-multistream.js_
         Serial.println();
         delay(100);
     }
+
+### Linux version
+    $ uname -a
+    $ cat /etc/os-release 
