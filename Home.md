@@ -230,12 +230,15 @@ Arduino example to use with _plotly-serial-multistream.js_
     }
 
 ## Troubleshooting
-### Show syslog
+### Syslog
     $ cat /var/log/syslog
 
 ### Linux version
     $ uname -a
     $ cat /etc/os-release 
+
+### Hardware [version](http://ozzmaker.com/check-raspberry-software-hardware-version-command-line/)
+    $ cat /proc/cpuinfo
 
 ### Undo [Soft Blocking](https://askubuntu.com/questions/62166/siocsifflags-operation-not-possible-due-to-rf-kill#62167) if wlan0 missing
     $ sudo rfkill list
