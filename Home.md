@@ -73,10 +73,6 @@ For setup, create the same file [on the boot partition of the SD card](http://ra
 
     wpa_supplicant.conf
 
-### Undo [Soft Blocking](https://askubuntu.com/questions/62166/siocsifflags-operation-not-possible-due-to-rf-kill#62167) if wlan0 missing
-    $ sudo rfkill list
-    $ sudo rfkill unblock wifi
-
 ### Configure 3G with [Hologram Nova](https://hologram.io/start)
     $ sudo apt-get update
     $ sudo apt-get remove python-pip
@@ -237,3 +233,7 @@ Arduino example to use with _plotly-serial-multistream.js_
 ### Linux version
     $ uname -a
     $ cat /etc/os-release 
+
+### Undo [Soft Blocking](https://askubuntu.com/questions/62166/siocsifflags-operation-not-possible-due-to-rf-kill#62167) if wlan0 missing
+    $ sudo rfkill list
+    $ sudo rfkill unblock wifi
