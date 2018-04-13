@@ -97,6 +97,11 @@ to the file _boot/config.txt_
 ### Copy files to your Pi
 With _scp_ (or [WinSCP](http://winscp.net/eng/download.php) on Windows)
 ### Install Node.js
+    $ apt-get install node
+    $ apt-get install npm
+
+or
+
     $ wget http://node-arm.herokuapp.com/node_latest_armhf.deb
     $ sudo dpkg -i node_latest_armhf.deb
     $ node -v
