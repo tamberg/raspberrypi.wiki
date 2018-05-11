@@ -97,16 +97,7 @@ to the file _boot/config.txt_
 
 ### Configure 3G with [Twilio Wireless](https://www.twilio.com/console/wireless)
 
-Follow the steps above for [Hologram Nova](https://github.com/tamberg/raspberrypi/wiki#configure-3g-with-hologram-nova), then
-
-    $ cd /usr/local/lib/python2.7/dist-packages/Hologram/Network/Modem/chatscripts/
-    $ mv default-script default-script_hologram
-    $ wget -O default-script_twilio https://raw.githubusercontent.com/twilio/wireless-ppp-scripts/master/chatscripts/twilio
-    $ sudo chmod a+x default-script_twilio
-    $ sudo cp default-script_twilio default-script
-    $ sudo reboot
-
-Or, based on [https://github.com/twilio/wireless-ppp-scripts](https://github.com/twilio/wireless-ppp-scripts) and [https://www.twilio.com/docs/wireless/quickstart/raspberry-pi-headless-usb-modem](https://www.twilio.com/docs/wireless/quickstart/raspberry-pi-headless-usb-modem)
+As described in Twilio's Wireless PPP Script [README](https://github.com/twilio/wireless-ppp-scripts) and [Quickstart](https://www.twilio.com/docs/wireless/quickstart/raspberry-pi-headless-usb-modem), type
 
     $ sudo apt-get update
     $ sudo apt-get install ppp usb-modeswitch
