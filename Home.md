@@ -95,11 +95,9 @@ if you dare, also add
 
 to the file _boot/config.txt_
 
-### Configure 3G with Hologram Nova and Twilio Wireless SIM
+### Configure 3G with [Twilio Wireless](https://www.twilio.com/console/wireless)
 
-Follow the steps above for [Hologram Nova](https://github.com/tamberg/raspberrypi/wiki#configure-3g-with-hologram-nova)
-
-Then
+Follow the steps above for [Hologram Nova](https://github.com/tamberg/raspberrypi/wiki#configure-3g-with-hologram-nova), then
 
     $ find -name "default-script"
     /usr/local/lib/python2.7/dist-packages/Hologram/Network/Modem/chatscripts/default-script
