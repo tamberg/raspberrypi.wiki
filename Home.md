@@ -108,8 +108,16 @@ Follow the steps above for [Hologram Nova](https://github.com/tamberg/raspberryp
 
 Or, based on [https://github.com/twilio/wireless-ppp-scripts](https://github.com/twilio/wireless-ppp-scripts) and [https://www.twilio.com/docs/wireless/quickstart/raspberry-pi-headless-usb-modem](https://www.twilio.com/docs/wireless/quickstart/raspberry-pi-headless-usb-modem)
 
-$ sudo nano /etc/ppp/peers/twilio
-$ sudo pon twilio
+    $ sudo apt-get update
+    $ sudo apt-get install ppp usb-modeswitch
+    $ wget https://github.com/twilio/wireless-ppp-scripts/archive/master.zip
+    $ unzip master.zip
+    $ cd wireless-ppp-scripts
+    $ sudo cp chatscripts/twilio /etc/chatscripts
+    $ sudo cp peers/twilio /etc/ppp/peers
+    $ sudo nano /etc/ppp/peers/twilio
+    (change /dev/ttyUSB0 to /dev/ttyACM0)
+    $ sudo pon twilio
 
 ### Copy files to your Pi
 With _scp_ (or [WinSCP](http://winscp.net/eng/download.php) on Windows)
