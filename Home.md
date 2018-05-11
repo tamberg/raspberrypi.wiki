@@ -108,7 +108,7 @@ Now open the _twilio_ peers file with
 
     $ sudo nano /etc/ppp/peers/twilio
     
-And change _/dev/ttyUSB0_ to
+and change _/dev/ttyUSB0_ to
 
     /dev/ttyACM0
 
