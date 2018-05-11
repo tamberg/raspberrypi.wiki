@@ -112,9 +112,14 @@ Or, based on [https://github.com/twilio/wireless-ppp-scripts](https://github.com
     $ sudo apt-get install ppp usb-modeswitch
     $ sudo wget -O /etc/chatscripts/twilio https://raw.githubusercontent.com/twilio/wireless-ppp-scripts/master/chatscripts/twilio
     $ sudo wget -O /etc/ppp/peers/twilio https://raw.githubusercontent.com/twilio/wireless-ppp-scripts/master/peers/twilio
+
+Now open the _twilio_ peers file with
+
     $ sudo nano /etc/ppp/peers/twilio
     
-And change _/dev/ttyUSB0_ to _/dev/ttyACM0_
+And change _/dev/ttyUSB0_ to
+
+    /dev/ttyACM0
 
 Then open _rc.local_ with
 
