@@ -113,8 +113,16 @@ Or, based on [https://github.com/twilio/wireless-ppp-scripts](https://github.com
     $ sudo wget -O /etc/chatscripts/twilio https://raw.githubusercontent.com/twilio/wireless-ppp-scripts/master/chatscripts/twilio
     $ sudo wget -O /etc/ppp/peers/twilio https://raw.githubusercontent.com/twilio/wireless-ppp-scripts/master/peers/twilio
     $ sudo nano /etc/ppp/peers/twilio
-    (change /dev/ttyUSB0 to /dev/ttyACM0)
-    $ sudo pon twilio
+    
+And change _/dev/ttyUSB0_ to _/dev/ttyACM0_
+
+Then open _rc.local_ with
+
+    $ sudo nano /etc/rc.local
+
+and add the line
+
+    sudo pon twilio
 
 ### Copy files to your Pi
 With _scp_ (or [WinSCP](http://winscp.net/eng/download.php) on Windows)
