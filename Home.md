@@ -106,7 +106,10 @@ Follow the steps above for [Hologram Nova](https://github.com/tamberg/raspberryp
     $ sudo cp default-script_twilio default-script
     $ sudo reboot
 
-Or follow the steps in [https://github.com/twilio/wireless-ppp-scripts](https://github.com/twilio/wireless-ppp-scripts).
+Or, based on [https://github.com/twilio/wireless-ppp-scripts](https://github.com/twilio/wireless-ppp-scripts) and [https://www.twilio.com/docs/wireless/quickstart/raspberry-pi-headless-usb-modem](https://www.twilio.com/docs/wireless/quickstart/raspberry-pi-headless-usb-modem)
+
+$ sudo nano /etc/ppp/peers/twilio
+$ sudo pon twilio
 
 ### Copy files to your Pi
 With _scp_ (or [WinSCP](http://winscp.net/eng/download.php) on Windows)
