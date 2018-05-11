@@ -106,6 +106,8 @@ Follow the steps above for [Hologram Nova](https://github.com/tamberg/raspberryp
     $ sudo cp default-script_twilio default-script
     $ sudo reboot
 
+Or follow the steps in [https://github.com/twilio/wireless-ppp-scripts](https://github.com/twilio/wireless-ppp-scripts).
+
 ### Copy files to your Pi
 With _scp_ (or [WinSCP](http://winscp.net/eng/download.php) on Windows)
 ### Install Node.js
