@@ -99,16 +99,10 @@ to the file _boot/config.txt_
 
 Follow the steps above for [Hologram Nova](https://github.com/tamberg/raspberrypi/wiki#configure-3g-with-hologram-nova), then
 
-    $ find -name "default-script"
-    /usr/local/lib/python2.7/dist-packages/Hologram/Network/Modem/chatscripts/default-script
-
     $ cd /usr/local/lib/python2.7/dist-packages/Hologram/Network/Modem/chatscripts/
-    $ cat default-script
     $ mv default-script default-script_hologram
-
     $ wget -O default-script_twilio https://raw.githubusercontent.com/twilio/wireless-ppp-scripts/master/chatscripts/twilio
     $ sudo chmod a+x default-script_twilio
-
     $ sudo cp default-script_twilio default-script
     $ sudo reboot
 
