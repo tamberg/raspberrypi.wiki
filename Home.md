@@ -95,7 +95,7 @@ if you dare, also add
 
 to the file _boot/config.txt_
 
-### Configure 3G with [Twilio Wireless](https://www.twilio.com/console/wireless)
+### Configure 3G PPP with [Twilio Wireless](https://www.twilio.com/console/wireless)
 
 As described in Twilio's Wireless PPP Script [README](https://github.com/twilio/wireless-ppp-scripts) and [Quickstart](https://www.twilio.com/docs/wireless/quickstart/raspberry-pi-headless-usb-modem), type
 
