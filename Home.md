@@ -97,7 +97,7 @@ to the file _boot/config.txt_
 
 ### Configure 3G PPP with [Twilio Wireless](https://www.twilio.com/console/wireless)
 
-As described in Twilio's [README](https://github.com/twilio/wireless-ppp-scripts) and [Quickstart](https://www.twilio.com/docs/wireless/quickstart/raspberry-pi-headless-usb-modem), tested with a [Hologram Nova](https://hologram.io/nova/) USB modem, type
+Based on Twilio's [README](https://github.com/twilio/wireless-ppp-scripts) and [Quickstart](https://www.twilio.com/docs/wireless/quickstart/raspberry-pi-headless-usb-modem), tested with a [Hologram Nova](https://hologram.io/nova/) USB modem. Type
 
     $ sudo apt-get update
     $ sudo apt-get install ppp usb-modeswitch
