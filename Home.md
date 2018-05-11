@@ -110,11 +110,8 @@ Or, based on [https://github.com/twilio/wireless-ppp-scripts](https://github.com
 
     $ sudo apt-get update
     $ sudo apt-get install ppp usb-modeswitch
-    $ wget https://github.com/twilio/wireless-ppp-scripts/archive/master.zip
-    $ unzip master.zip
-    $ cd wireless-ppp-scripts
-    $ sudo cp chatscripts/twilio /etc/chatscripts
-    $ sudo cp peers/twilio /etc/ppp/peers
+    $ sudo wget -O /etc/chatscripts/twilio https://raw.githubusercontent.com/twilio/wireless-ppp-scripts/master/chatscripts/twilio
+    $ sudo wget -O /etc/ppp/peers/twilio https://raw.githubusercontent.com/twilio/wireless-ppp-scripts/master/peers/twilio
     $ sudo nano /etc/ppp/peers/twilio
     (change /dev/ttyUSB0 to /dev/ttyACM0)
     $ sudo pon twilio
