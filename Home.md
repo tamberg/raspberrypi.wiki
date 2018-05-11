@@ -95,6 +95,25 @@ if you dare, also add
 
 to the file _boot/config.txt_
 
+### Configure 3G with Hologram Nova and Twilio Wireless SIM
+
+Follow the steps above for [Hologram Nova](https://github.com/tamberg/raspberrypi/wiki#configure-3g-with-hologram-nova)
+
+Then
+
+    $ find -name "default-script"
+    /usr/local/lib/python2.7/dist-packages/Hologram/Network/Modem/chatscripts/default-script
+
+    $ cd /usr/local/lib/python2.7/dist-packages/Hologram/Network/Modem/chatscripts/
+    $ cat default-script
+    $ mv default-script default-script_hologram
+
+    $ wget -O default-script_twilio https://raw.githubusercontent.com/twilio/wireless-ppp-scripts/master/chatscripts/twilio
+    $ sudo chmod a+x default-script_twilio
+
+    $ sudo cp default-script_twilio default-script
+    $ sudo reboot
+
 ### Copy files to your Pi
 With _scp_ (or [WinSCP](http://winscp.net/eng/download.php) on Windows)
 ### Install Node.js
