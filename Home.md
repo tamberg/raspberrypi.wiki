@@ -4,7 +4,7 @@ Build IoT projects with Raspberry Pi, Arduino and Node.js
 ### IMG to SD card
 https://www.raspberrypi.org/downloads/raspbian/ > Download [Jessie Lite](https://downloads.raspberrypi.org/raspbian_lite_latest) > Unzip IMG
 
-Download an SD card tool (file copy won't work)
+Download a tool (file copy won't work) to burn the IMG to a SD card
 - https://etcher.io/ (MacOS, Windows, Linux)
 - https://github.com/RayViljoen/Raspberry-PI-SD-Installer-OS-X (Mac OSX, /dev/disk2s1)
 - https://fedoraproject.org/wiki/Fedora_ARM_Installer#Download_.26_Install_-_1.1.1-8 (Windows)
