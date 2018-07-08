@@ -7,18 +7,23 @@ https://www.raspberrypi.org/downloads/raspbian/ > Download [Jessie Lite](https:/
 https://github.com/RayViljoen/Raspberry-PI-SD-Installer-OS-X (Mac OSX, /dev/disk2s1)
 https://fedoraproject.org/wiki/Fedora_ARM_Installer#Download_.26_Install_-_1.1.1-8 (Windows)
 
-Then, to add a (empty) file called `ssh` to the `boot` partition of the SD card, to [enable SSH](https://www.raspberrypi.org/blog/a-security-update-for-raspbian-pixel/), type
+Then, add a (empty) file called `ssh` to the `boot` partition of the SD card, to [enable SSH](https://www.raspberrypi.org/blog/a-security-update-for-raspbian-pixel/)
 
     $ cd /Volumes/boot
     $ touch ssh
 
-And, to enable [sharing via USB, for the Zero](https://www.thepolyglotdeveloper.com/2016/06/connect-raspberry-pi-zero-usb-cable-ssh/)
+And, to enable [sharing via USB, for the Zero](https://www.thepolyglotdeveloper.com/2016/06/connect-raspberry-pi-zero-usb-cable-ssh/) append `dtoverlay=dwc2` to `config.txt` with
 
-    # Add the following line to the bottom of config.txt on the SD card
+    $ nano config.txt
+    $ cat config.txt
+    ...
     dtoverlay=dwc2
 
-    # Add the following parameter after rootwait in cmdline.txt
-    modules-load=dwc2,g_ether
+Also add `modules-load=dwc2,g_ether` after `rootwait` in `cmdline.txt`
+
+    $ nano cmdline.txt
+    $ cat cmdline.txt
+    ... rootwait modules-load=dwc2,g_ether ...
 
 ### Find your Pi
 With _ifconfig_ (or _ipconfig_ on Windows)
