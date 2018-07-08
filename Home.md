@@ -12,17 +12,13 @@ Then, to add a (empty) file called `ssh` to the `boot` partition of the SD card,
     $ cd /Volumes/boot
     $ touch ssh
 
-Or to enable [sharing via USB, for the Zero](https://www.thepolyglotdeveloper.com/2016/06/connect-raspberry-pi-zero-usb-cable-ssh/)
+And, to enable [sharing via USB, for the Zero](https://www.thepolyglotdeveloper.com/2016/06/connect-raspberry-pi-zero-usb-cable-ssh/)
 
     # Add the following line to the bottom of config.txt on the SD card
     dtoverlay=dwc2
 
     # Add the following parameter after rootwait in cmdline.txt
     modules-load=dwc2,g_ether
-
-    # Add a file called ssh, insert SD card, plug in USB
-
-    $ ssh pi@raspberrypi.local
 
 ### Find your Pi
 With _ifconfig_ (or _ipconfig_ on Windows)
