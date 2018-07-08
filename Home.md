@@ -12,6 +12,18 @@ Then, to add a (empty) file called `ssh` to the `boot` partition of the SD card,
     $ cd /Volumes/boot
     $ touch ssh
 
+Or [via USB, for the Zero](https://www.thepolyglotdeveloper.com/2016/06/connect-raspberry-pi-zero-usb-cable-ssh/)
+
+    # Add the following line to the bottom of config.txt on the SD card
+    dtoverlay=dwc2
+
+    # Add the following parameter after rootwait in cmdline.txt
+    modules-load=dwc2,g_ether
+
+    # Add a file called ssh, insert SD card, plug in USB
+
+    $ ssh pi@raspberrypi.local
+
 ### Find your Pi
 With _ifconfig_ (or _ipconfig_ on Windows)
 
@@ -41,18 +53,6 @@ With _ssh_ (or [PuTTY](http://www.putty.org/) on Windows), default password _ras
 Or [via FTDI Serial](http://makezine.com/2014/02/28/talking-to-the-raspberry-pis-serial-console-with-an-ftdi-breakout-board/) (up to Pi 2, or with [this fix for Pi 3](http://spellfoundry.com/2016/05/29/configuring-gpio-serial-port-raspbian-jessie-including-pi-3/)).
 
     3V3 (!), Pin 6 = GND, 8 = TX, 10 = RX
-
-Or [via USB, for the Zero](https://www.thepolyglotdeveloper.com/2016/06/connect-raspberry-pi-zero-usb-cable-ssh/)
-
-    # Add the following line to the bottom of config.txt on the SD card
-    dtoverlay=dwc2
-
-    # Add the following parameter after rootwait in cmdline.txt
-    modules-load=dwc2,g_ether
-
-    # Add a file called ssh, insert SD card, plug in USB
-
-    $ ssh pi@raspberrypi.local
 
 ### Remotely access your Pi
 https://yaler.net/raspberrypi
