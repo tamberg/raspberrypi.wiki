@@ -19,7 +19,7 @@ And, to enable [sharing via USB, for the Zero](https://www.thepolyglotdeveloper.
     …
     dtoverlay=dwc2
 
-Also add `modules-load=dwc2,g_ether` after `rootwait` in `cmdline.txt`
+Also for access via USB, add `modules-load=dwc2,g_ether` after `rootwait` in `cmdline.txt`
 
     $ nano cmdline.txt
     $ cat cmdline.txt
