@@ -12,7 +12,7 @@ Then, to add a (empty) file called `ssh` to the `boot` partition of the SD card,
     $ cd /Volumes/boot
     $ touch ssh
 
-Or [via USB, for the Zero](https://www.thepolyglotdeveloper.com/2016/06/connect-raspberry-pi-zero-usb-cable-ssh/)
+Or to enable [sharing via USB, for the Zero](https://www.thepolyglotdeveloper.com/2016/06/connect-raspberry-pi-zero-usb-cable-ssh/), type
 
     # Add the following line to the bottom of config.txt on the SD card
     dtoverlay=dwc2
