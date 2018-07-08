@@ -13,7 +13,7 @@ Then, to add a (empty) file called `ssh` to the `boot` partition of the SD card,
     $ touch ssh
 
 ### Find your Pi
-With _ifconfig_ (or _ipconfig_ on Windows) and [nmap](https://nmap.org/download.html), using your local IP
+With _ifconfig_ (or _ipconfig_ on Windows)
 
     $ ifconfig
     en0: flags…
@@ -22,10 +22,17 @@ With _ifconfig_ (or _ipconfig_ on Windows) and [nmap](https://nmap.org/download.
         inet 192.168.0.23
         …
 
+And [nmap](https://nmap.org/download.html), using your local IP
+
     $ nmap 192.168.0.0-255 -p22
     Nmap scan report for 192.168.0.42
     …
     22/tcp open  ssh
+
+Or, to find your Pi Zero via USB (if Internet Sharing is enabled), type
+
+    $ dns-sd -G v4 raspberrypi.local
+
 ### Access your Pi
 With _ssh_ (or [PuTTY](http://www.putty.org/) on Windows), default password _raspberry_
 
