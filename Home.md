@@ -16,14 +16,14 @@ And, to enable [sharing via USB, for the Zero](https://www.thepolyglotdeveloper.
 
     $ nano config.txt
     $ cat config.txt
-    ...
+    …
     dtoverlay=dwc2
 
 Also add `modules-load=dwc2,g_ether` after `rootwait` in `cmdline.txt`
 
     $ nano cmdline.txt
     $ cat cmdline.txt
-    ... rootwait modules-load=dwc2,g_ether ...
+    … rootwait modules-load=dwc2,g_ether …
 
 ### Find your Pi
 With _ifconfig_ (or _ipconfig_ on Windows)
