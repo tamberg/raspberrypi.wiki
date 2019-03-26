@@ -145,9 +145,7 @@ With _scp_ (or [WinSCP](http://winscp.net/eng/download.php) on Windows)
 
 or
 
-    $ wget http://node-arm.herokuapp.com/node_latest_armhf.deb
-    $ sudo dpkg -i node_latest_armhf.deb
-    $ node -v
+    https://www.instructables.com/id/Install-Nodejs-and-Npm-on-Raspberry-Pi/
 
 ### Learn more
 https://learn.adafruit.com/series/learn-raspberry-pi
