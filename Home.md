@@ -59,14 +59,14 @@ Or, via USB, if there's only one Pi
 
 Or [via FTDI Serial](http://makezine.com/2014/02/28/talking-to-the-raspberry-pis-serial-console-with-an-ftdi-breakout-board/) (up to Pi 2, or with [this fix for Pi 3](http://spellfoundry.com/2016/05/29/configuring-gpio-serial-port-raspbian-jessie-including-pi-3/)).
 <pre>
-    3V3 (!), Pin 6 = GND, 8 = TX, 10 = RX
+3V3 (!), Pin 6 = GND, 8 = TX, 10 = RX
 
-    $ sudo nano /boot/config.txt
-    enable_uart=1
-    core_freq=250
+$ sudo nano /boot/config.txt
+enable_uart=1
+core_freq=250
 
-    $ screen /dev/tty.u<TAB> 9600
-    $ stty sane
+$ screen /dev/tty.u... 9600
+$ stty sane
 </pre>
 ### Remotely access your Pi
 https://yaler.net/raspberrypi
